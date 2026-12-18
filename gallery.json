@@ -1,5 +1,47 @@
 [
   {
+    "id": "20261218_053",
+    "title": "Agent_Gen_00037_",
+    "source_file": "Agent_Gen_00037_.png",
+    "image": "./images/20261218_053_Agent_Gen_00037_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:38:43",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "award winning editorial photograph, photorealistic, elegant garden party venue, fields of grass, glowing amber festoon lights casually strung between dark trees, dreamy golden hour, sun through the trees to the right, (outdoor open-air stage in the background:1.3), out of focus hanging bulbs high, park, wide outdoor establishing shot, dark left half, deep forest green shadows and amber highlights, quiet and intimate, atmospheric cinematic photography, Kodak Portra 400 color film, subtle grain, natural light, beautiful composition, high detail",
+    "negative": "people, crowd, human, man, woman, child, audience, musician, (person:1.5), face, hand, human figure, people silhouette, body, animal, graffiti, readable letters, signage, text, logo, watermark, illustration, concept art, 3d render, cartoon, anime, drawing, artificial oversaturation, extreme HDR, artificial colors, blown highlights, deformed, malformed, amateur, blurry, frame, border, duplicated instruments, extra guitars",
+    "params": {
+      "seed": 572315849,
+      "steps": 28,
+      "cfg": 6.8,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261218_052",
+    "title": "Agent_Gen_00036_",
+    "source_file": "Agent_Gen_00036_.png",
+    "image": "./images/20261218_052_Agent_Gen_00036_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:38:35",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "award winning editorial photograph, photorealistic, product still life, (a vintage chrome stage microphone on its stand:1.2), silhouette in the dark, faded brass metallic object, side view, behind it a (gorgeous golden bokeh background of shimmering incandescent light bulbs:1.35), dark green, outdoor summer dusk, deep forest green shadows and amber highlights, quiet and intimate, atmospheric cinematic photography, Kodak Portra 400 color film, subtle grain, natural light, beautiful composition, high detail",
+    "negative": "people, crowd, human, man, woman, child, audience, musician, (person:1.5), face, hand, human figure, people silhouette, body, animal, graffiti, readable letters, signage, text, logo, watermark, illustration, concept art, 3d render, cartoon, anime, drawing, artificial oversaturation, extreme HDR, artificial colors, blown highlights, deformed, malformed, amateur, blurry, frame, border, duplicated instruments, extra guitars",
+    "params": {
+      "seed": 572309824,
+      "steps": 28,
+      "cfg": 6.8,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "电商图"
+    ]
+  },
+  {
     "id": "20261218_051",
     "title": "Agent_Gen_00035_",
     "source_file": "Agent_Gen_00035_.png",
