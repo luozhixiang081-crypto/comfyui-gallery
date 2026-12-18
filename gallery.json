@@ -1,5 +1,47 @@
 [
   {
+    "id": "20261218_035",
+    "title": "Agent_Gen_00019_",
+    "source_file": "Agent_Gen_00019_.png",
+    "image": "./images/20261218_035_Agent_Gen_00019_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:09:24",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(one round strawberry shortcake:1.55) on an elegant plate on a wooden picnic table, white cream frosting with fresh strawberries, dark blue scenic background, delicious strawberries, bokeh lights, fairy lights, dramatic lighting, (night beach:1.2), dark starry sky, cosmos, glow, magical ethereal, dreamy, aesthetically pleasing, colorful, soft light, fine detailed food photography, wide shot, masterpiece",
+    "negative": "people, person, arms, hand, human, face, eyes, figure, girl, boy, portrait, watermark, signature, text, letters, writing, blurry, bad quality, distorted, overexposure, numbers, border, plate of cupcakes, candles, candle, fire, flame, collage, duplicate",
+    "params": {
+      "seed": 570559473,
+      "steps": 28,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261218_034",
+    "title": "Agent_Gen_00018_",
+    "source_file": "Agent_Gen_00018_.png",
+    "image": "./images/20261218_034_Agent_Gen_00018_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:09:18",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(one round strawberry shortcake:1.55) on an elegant plate on a wooden picnic table, white cream frosting with fresh strawberries, dark blue scenic background, delicious strawberries, bokeh lights, fairy lights, dramatic lighting, (night beach:1.2), dark starry sky, cosmos, glow, magical ethereal, dreamy, aesthetically pleasing, colorful, soft light, fine detailed food photography, wide shot, masterpiece",
+    "negative": "people, person, arms, hand, human, face, eyes, figure, girl, boy, portrait, watermark, signature, text, letters, writing, blurry, bad quality, distorted, overexposure, numbers, border, plate of cupcakes, candles, candle, fire, flame, collage, duplicate",
+    "params": {
+      "seed": 570553431,
+      "steps": 28,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261218_033",
     "title": "Agent_Gen_00017_",
     "source_file": "Agent_Gen_00017_.png",
