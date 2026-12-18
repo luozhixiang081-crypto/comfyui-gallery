@@ -1,5 +1,26 @@
 [
   {
+    "id": "20261218_027",
+    "title": "Agent_Gen_00011_",
+    "source_file": "Agent_Gen_00011_.png",
+    "image": "./images/20261218_027_Agent_Gen_00011_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:00:44",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "masterpiece, magical gouache illustration, wide night sky of deep midnight ultramarine blue with few tiny pinpoints of stars, (dark empty night sky above:1.2), beautiful atmospheric cotton candy pink and peach clouds only on bottom edge, storybook oil painting, subtle brushwork, dreamy blue hour, stars, serene, finely detailed, empty landscape",
+    "negative": "people, person, arms, hand, human, face, eyes, figure, girl, boy, portrait, watermark, signature, text, letters, writing, blurry, bad quality, distorted, overexposure, numbers, border, plate of cupcakes, candles, candle, fire, flame, collage, duplicate",
+    "params": {
+      "seed": 570038089,
+      "steps": 28,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "风景"
+    ]
+  },
+  {
     "id": "20261218_026",
     "title": "Agent_Gen_00010_",
     "source_file": "Agent_Gen_00010_.png",
