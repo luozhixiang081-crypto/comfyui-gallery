@@ -1,5 +1,47 @@
 [
   {
+    "id": "20261218_041",
+    "title": "Agent_Gen_00025_",
+    "source_file": "Agent_Gen_00025_.png",
+    "image": "./images/20261218_041_Agent_Gen_00025_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:22:42",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(a single strawberry shortcake:1.25) on a porcelain plate, side view, white cream frosting topped with red strawberries in a circle, on a pink cake stand, sponge and strawberry layers, (white background:1.3), isolated on white, detailed Japanese kawaii anime food illustration, beautiful pastel shades, very detailed appetizing, slight shading, elegant, whimsical, soft gouache, picture book, wide shot",
+    "negative": "people, person, arms, hand, human, face, eyes, figure, girl, boy, portrait, watermark, signature, text, letters, writing, blurry, bad quality, distorted, overexposure, numbers, border, plate of cupcakes, candles, candle, fire, flame, collage, duplicate",
+    "params": {
+      "seed": 571358443,
+      "steps": 28,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261218_040",
+    "title": "Agent_Gen_00024_",
+    "source_file": "Agent_Gen_00024_.png",
+    "image": "./images/20261218_040_Agent_Gen_00024_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:22:37",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(a single strawberry shortcake:1.25) on a porcelain plate, side view, white cream frosting topped with red strawberries in a circle, on a pink cake stand, sponge and strawberry layers, (white background:1.3), isolated on white, detailed Japanese kawaii anime food illustration, beautiful pastel shades, very detailed appetizing, slight shading, elegant, whimsical, soft gouache, picture book, wide shot",
+    "negative": "people, person, arms, hand, human, face, eyes, figure, girl, boy, portrait, watermark, signature, text, letters, writing, blurry, bad quality, distorted, overexposure, numbers, border, plate of cupcakes, candles, candle, fire, flame, collage, duplicate",
+    "params": {
+      "seed": 571353423,
+      "steps": 28,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261218_039",
     "title": "Agent_Gen_00023_",
     "source_file": "Agent_Gen_00023_.png",
