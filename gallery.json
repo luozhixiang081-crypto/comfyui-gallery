@@ -1,5 +1,47 @@
 [
   {
+    "id": "20261218_045",
+    "title": "Agent_Gen_00029_",
+    "source_file": "Agent_Gen_00029_.png",
+    "image": "./images/20261218_045_Agent_Gen_00029_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:34:50",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "award winning editorial photograph, photorealistic, still life of (one beautiful vintage wooden acoustic guitar:1.35) leaning against a small black amplifier on grass under tree, fairy lights bokeh in background, low angle candid photography, dark green leaves, soft glowing evening light, backlit by golden hour sunset, deep forest green shadows and amber highlights, quiet and intimate, atmospheric cinematic photography, Kodak Portra 400 color film, subtle grain, natural light, beautiful composition, high detail",
+    "negative": "people, crowd, human, man, woman, child, audience, musician, (person:1.5), face, hand, human figure, people silhouette, body, animal, graffiti, readable letters, signage, text, logo, watermark, illustration, concept art, 3d render, cartoon, anime, drawing, artificial oversaturation, extreme HDR, artificial colors, blown highlights, deformed, malformed, amateur, blurry, frame, border, duplicated instruments, extra guitars",
+    "params": {
+      "seed": 572083955,
+      "steps": 28,
+      "cfg": 6.8,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261218_044",
+    "title": "Agent_Gen_00028_",
+    "source_file": "Agent_Gen_00028_.png",
+    "image": "./images/20261218_044_Agent_Gen_00028_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:34:42",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "award winning editorial photograph, photorealistic, closeup of a (single professional black dynamic microphone with silver mesh grille:1.35) on mic stand, outdoor sunset concert, angle, metal rim light, golden shimmering out of focus fairy lights in background, a dark forest in background, telephoto photo at f1.8, deep forest green shadows and amber highlights, quiet and intimate, atmospheric cinematic photography, Kodak Portra 400 color film, subtle grain, natural light, beautiful composition, high detail",
+    "negative": "people, crowd, human, man, woman, child, audience, musician, (person:1.5), face, hand, human figure, people silhouette, body, animal, graffiti, readable letters, signage, text, logo, watermark, illustration, concept art, 3d render, cartoon, anime, drawing, artificial oversaturation, extreme HDR, artificial colors, blown highlights, deformed, malformed, amateur, blurry, frame, border, duplicated instruments, extra guitars",
+    "params": {
+      "seed": 572076932,
+      "steps": 28,
+      "cfg": 6.8,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261218_043",
     "title": "Agent_Gen_00027_",
     "source_file": "Agent_Gen_00027_.png",
