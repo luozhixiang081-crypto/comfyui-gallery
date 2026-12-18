@@ -1,5 +1,26 @@
 [
   {
+    "id": "20261218_036",
+    "title": "Agent_Gen_00020_",
+    "source_file": "Agent_Gen_00020_.png",
+    "image": "./images/20261218_036_Agent_Gen_00020_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:09:29",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(one round strawberry shortcake:1.55) on an elegant plate on a wooden picnic table, white cream frosting with fresh strawberries, dark blue scenic background, delicious strawberries, bokeh lights, fairy lights, dramatic lighting, (night beach:1.2), dark starry sky, cosmos, glow, magical ethereal, dreamy, aesthetically pleasing, colorful, soft light, fine detailed food photography, wide shot, masterpiece",
+    "negative": "people, person, arms, hand, human, face, eyes, figure, girl, boy, portrait, watermark, signature, text, letters, writing, blurry, bad quality, distorted, overexposure, numbers, border, plate of cupcakes, candles, candle, fire, flame, collage, duplicate",
+    "params": {
+      "seed": 570564495,
+      "steps": 28,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261218_035",
     "title": "Agent_Gen_00019_",
     "source_file": "Agent_Gen_00019_.png",
