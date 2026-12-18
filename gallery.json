@@ -1,5 +1,47 @@
 [
   {
+    "id": "20261218_038",
+    "title": "Agent_Gen_00022_",
+    "source_file": "Agent_Gen_00022_.png",
+    "image": "./images/20261218_038_Agent_Gen_00022_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:09:45",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(a gorgeous deep dark blue starry night sky over a calm violet ocean:1.4), magical sparkly stars, sunset peach clouds on the sides, luminous pink and lavender clouds on the far horizon, reflection on water, gorgeous fantasy, peaceful serene scenery only, soft lights, detailed anime background art, richly colored, highly detailed whimsical illustration, deep ultramarine, twilight, atmospheric, masterpiece",
+    "negative": "people, person, arms, hand, human, face, eyes, figure, girl, boy, portrait, watermark, signature, text, letters, writing, blurry, bad quality, distorted, overexposure, numbers, border, plate of cupcakes, candles, candle, fire, flame, collage, duplicate",
+    "params": {
+      "seed": 570577677,
+      "steps": 28,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "风景"
+    ]
+  },
+  {
+    "id": "20261218_037",
+    "title": "Agent_Gen_00021_",
+    "source_file": "Agent_Gen_00021_.png",
+    "image": "./images/20261218_037_Agent_Gen_00021_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:09:37",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(a gorgeous deep dark blue starry night sky over a calm violet ocean:1.4), magical sparkly stars, sunset peach clouds on the sides, luminous pink and lavender clouds on the far horizon, reflection on water, gorgeous fantasy, peaceful serene scenery only, soft lights, detailed anime background art, richly colored, highly detailed whimsical illustration, deep ultramarine, twilight, atmospheric, masterpiece",
+    "negative": "people, person, arms, hand, human, face, eyes, figure, girl, boy, portrait, watermark, signature, text, letters, writing, blurry, bad quality, distorted, overexposure, numbers, border, plate of cupcakes, candles, candle, fire, flame, collage, duplicate",
+    "params": {
+      "seed": 570569650,
+      "steps": 28,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "风景"
+    ]
+  },
+  {
     "id": "20261218_036",
     "title": "Agent_Gen_00020_",
     "source_file": "Agent_Gen_00020_.png",
