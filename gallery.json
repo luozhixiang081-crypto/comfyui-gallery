@@ -1,5 +1,68 @@
 [
   {
+    "id": "20261218_063",
+    "title": "Agent_Gen_00047_",
+    "source_file": "Agent_Gen_00047_.png",
+    "image": "./images/20261218_063_Agent_Gen_00047_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:43:42",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "award winning editorial photograph, photorealistic, product shot of a classic dynamic black microphone on black stand, mesh spherical head of the microphone, minimal subject in foreground, (glowing fairy light bokeh at golden hour in forest:1.2), dramatic close up, deep forest green shadows and amber highlights, quiet and intimate, atmospheric cinematic photography, Kodak Portra 400 color film, subtle grain, natural light, beautiful composition, high detail",
+    "negative": "people, crowd, human, man, woman, child, audience, musician, (person:1.5), face, hand, human figure, people silhouette, body, animal, graffiti, readable letters, signage, text, logo, watermark, illustration, concept art, 3d render, cartoon, anime, drawing, artificial oversaturation, extreme HDR, artificial colors, blown highlights, deformed, malformed, amateur, blurry, frame, border, duplicated instruments, extra guitars",
+    "params": {
+      "seed": 572616982,
+      "steps": 28,
+      "cfg": 6.8,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "电商图"
+    ]
+  },
+  {
+    "id": "20261218_062",
+    "title": "Agent_Gen_00046_",
+    "source_file": "Agent_Gen_00046_.png",
+    "image": "./images/20261218_062_Agent_Gen_00046_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:43:35",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "award winning editorial photograph, photorealistic, product photograph of (a vintage acoustic guitar:1.3) standing against a dark tree, grass, outdoors, soft evening sunlight, an instrument detail, deep warm mahogany and amber silhouette, golden bokeh, deep forest green shadows and amber highlights, quiet and intimate, atmospheric cinematic photography, Kodak Portra 400 color film, subtle grain, natural light, beautiful composition, high detail",
+    "negative": "people, crowd, human, man, woman, child, audience, musician, (person:1.5), face, hand, human figure, people silhouette, body, animal, graffiti, readable letters, signage, text, logo, watermark, illustration, concept art, 3d render, cartoon, anime, drawing, artificial oversaturation, extreme HDR, artificial colors, blown highlights, deformed, malformed, amateur, blurry, frame, border, duplicated instruments, extra guitars",
+    "params": {
+      "seed": 572610956,
+      "steps": 28,
+      "cfg": 6.8,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "电商图"
+    ]
+  },
+  {
+    "id": "20261218_061",
+    "title": "Agent_Gen_00045_",
+    "source_file": "Agent_Gen_00045_.png",
+    "image": "./images/20261218_061_Agent_Gen_00045_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-18 13:43:30",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "award winning editorial photograph, photorealistic, empty (outdoor concert stage platform:1.4) towards right in a park, in the distance amidst shadowy trees, golden flecks, warm lights, magical golden string lights, unoccupied grass lawn before the crowd arrives, dark trees under a hazy sunset, super wide panoramic lens, cinematic perspective, deep forest green shadows and amber highlights, quiet and intimate, atmospheric cinematic photography, Kodak Portra 400 color film, subtle grain, natural light, beautiful composition, high detail",
+    "negative": "people, crowd, human, man, woman, child, audience, musician, (person:1.5), face, hand, human figure, people silhouette, body, animal, graffiti, readable letters, signage, text, logo, watermark, illustration, concept art, 3d render, cartoon, anime, drawing, artificial oversaturation, extreme HDR, artificial colors, blown highlights, deformed, malformed, amateur, blurry, frame, border, duplicated instruments, extra guitars",
+    "params": {
+      "seed": 572602926,
+      "steps": 28,
+      "cfg": 6.8,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261218_060",
     "title": "Agent_Gen_00044_",
     "source_file": "Agent_Gen_00044_.png",
