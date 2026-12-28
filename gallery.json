@@ -1,5 +1,68 @@
 [
   {
+    "id": "20261228_086",
+    "title": "SkipPropV2_00012_",
+    "source_file": "SkipPropV2_00012_.png",
+    "image": "./images/20261228_086_SkipPropV2_00012_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-28 11:13:01",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.45), (isolated game sprite rock:1.3), single floating round lumpy cratered space asteroid meteorite boulder, dark slate grey rock surface with deep craters and subtle warm amber and violet rim light on rock edges, cel-shaded anime illustration, crisp silhouette, hovering in empty white void, centered with wide white margin, masterpiece, best quality",
+    "negative": "human, person, boy, girl, man, woman, face, portrait, anime character, pilot, astronaut, water, ocean, waves, sea, horizon, sky, clouds, stars, space, galaxy, earth, moon, ground, pedestal, stand, base, shelf, circle frame, backdrop, cast shadow, reflection, wake, smoke, gradient background, dark background, grey background, border, frame, text, watermark, logo, multiple objects, cropped, cut off, blurry, low quality, worst quality, photo, realistic",
+    "params": {
+      "seed": 81104,
+      "steps": 24,
+      "cfg": 8.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261228_085",
+    "title": "SkipPropV2_00011_",
+    "source_file": "SkipPropV2_00011_.png",
+    "image": "./images/20261228_085_SkipPropV2_00011_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-28 11:12:56",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.45), (isolated game sprite rock:1.3), single floating round lumpy cratered space asteroid meteorite boulder, dark slate grey rock surface with deep craters and subtle warm amber and violet rim light on rock edges, cel-shaded anime illustration, crisp silhouette, hovering in empty white void, centered with wide white margin, masterpiece, best quality",
+    "negative": "human, person, boy, girl, man, woman, face, portrait, anime character, pilot, astronaut, water, ocean, waves, sea, horizon, sky, clouds, stars, space, galaxy, earth, moon, ground, pedestal, stand, base, shelf, circle frame, backdrop, cast shadow, reflection, wake, smoke, gradient background, dark background, grey background, border, frame, text, watermark, logo, multiple objects, cropped, cut off, blurry, low quality, worst quality, photo, realistic",
+    "params": {
+      "seed": 81103,
+      "steps": 24,
+      "cfg": 8.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261228_084",
+    "title": "SkipPropV2_00010_",
+    "source_file": "SkipPropV2_00010_.png",
+    "image": "./images/20261228_084_SkipPropV2_00010_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-28 11:12:50",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.45), (isolated game sprite rock:1.3), single floating round lumpy cratered space asteroid meteorite boulder, dark slate grey rock surface with deep craters and subtle warm amber and violet rim light on rock edges, cel-shaded anime illustration, crisp silhouette, hovering in empty white void, centered with wide white margin, masterpiece, best quality",
+    "negative": "human, person, boy, girl, man, woman, face, portrait, anime character, pilot, astronaut, water, ocean, waves, sea, horizon, sky, clouds, stars, space, galaxy, earth, moon, ground, pedestal, stand, base, shelf, circle frame, backdrop, cast shadow, reflection, wake, smoke, gradient background, dark background, grey background, border, frame, text, watermark, logo, multiple objects, cropped, cut off, blurry, low quality, worst quality, photo, realistic",
+    "params": {
+      "seed": 81102,
+      "steps": 24,
+      "cfg": 8.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261228_083",
     "title": "SkipPropV2_00009_",
     "source_file": "SkipPropV2_00009_.png",
