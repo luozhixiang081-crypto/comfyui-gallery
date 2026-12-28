@@ -1,5 +1,68 @@
 [
   {
+    "id": "20261228_092",
+    "title": "SkipSatV4_00003_",
+    "source_file": "SkipSatV4_00003_.png",
+    "image": "./images/20261228_092_SkipSatV4_00003_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-28 11:14:58",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "artificial satellite in orbit, nasa solar panel satellite, dark gold foil cube body, two large royal blue rectangular solar wings, symmetrical sci-fi spacecraft, clean crisp anime illustration, (pure solid white background:1.45), centered, full view, masterpiece",
+    "negative": "human, person, boy, girl, face, umbrella, parachute, tent, kite, stars, black space, earth, sky, clouds, water, shadow, frame, border, text, watermark, blurry, low quality, grey background",
+    "params": {
+      "seed": 102403,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261228_091",
+    "title": "SkipSatV4_00002_",
+    "source_file": "SkipSatV4_00002_.png",
+    "image": "./images/20261228_091_SkipSatV4_00002_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-28 11:14:53",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "artificial satellite in orbit, nasa solar panel satellite, dark gold foil cube body, two large royal blue rectangular solar wings, symmetrical sci-fi spacecraft, clean crisp anime illustration, (pure solid white background:1.45), centered, full view, masterpiece",
+    "negative": "human, person, boy, girl, face, umbrella, parachute, tent, kite, stars, black space, earth, sky, clouds, water, shadow, frame, border, text, watermark, blurry, low quality, grey background",
+    "params": {
+      "seed": 102402,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261228_090",
+    "title": "SkipSatV4_00001_",
+    "source_file": "SkipSatV4_00001_.png",
+    "image": "./images/20261228_090_SkipSatV4_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-28 11:14:47",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "artificial satellite in orbit, nasa solar panel satellite, dark gold foil cube body, two large royal blue rectangular solar wings, symmetrical sci-fi spacecraft, clean crisp anime illustration, (pure solid white background:1.45), centered, full view, masterpiece",
+    "negative": "human, person, boy, girl, face, umbrella, parachute, tent, kite, stars, black space, earth, sky, clouds, water, shadow, frame, border, text, watermark, blurry, low quality, grey background",
+    "params": {
+      "seed": 102401,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261228_089",
     "title": "SkipSatV3_00003_",
     "source_file": "SkipSatV3_00003_.png",
