@@ -1,5 +1,47 @@
 [
   {
+    "id": "20261228_089",
+    "title": "SkipSatV3_00003_",
+    "source_file": "SkipSatV3_00003_.png",
+    "image": "./images/20261228_089_SkipSatV3_00003_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-28 11:14:23",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.5), (isolated game asset:1.25), single solid golden-bronze octagonal space satellite probe connected to two dark blue rectangular solar panel wings and round golden dish antenna, thick sturdy metallic struts, cel-shaded sci-fi illustration, crisp bold dark outline, 3/4 view, centered with wide white margin, masterpiece, best quality",
+    "negative": "human, person, boy, girl, face, character, broken, floating parts, disconnected, hollow, transparent, stars, space, earth, sky, water, ground, shadow, frame, border, text, watermark, blurry, low quality, grey background",
+    "params": {
+      "seed": 91203,
+      "steps": 24,
+      "cfg": 8.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261228_088",
+    "title": "SkipSatV3_00002_",
+    "source_file": "SkipSatV3_00002_.png",
+    "image": "./images/20261228_088_SkipSatV3_00002_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-28 11:14:18",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.5), (isolated game asset:1.25), single solid golden-bronze octagonal space satellite probe connected to two dark blue rectangular solar panel wings and round golden dish antenna, thick sturdy metallic struts, cel-shaded sci-fi illustration, crisp bold dark outline, 3/4 view, centered with wide white margin, masterpiece, best quality",
+    "negative": "human, person, boy, girl, face, character, broken, floating parts, disconnected, hollow, transparent, stars, space, earth, sky, water, ground, shadow, frame, border, text, watermark, blurry, low quality, grey background",
+    "params": {
+      "seed": 91202,
+      "steps": 24,
+      "cfg": 8.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261228_087",
     "title": "SkipSatV3_00001_",
     "source_file": "SkipSatV3_00001_.png",
