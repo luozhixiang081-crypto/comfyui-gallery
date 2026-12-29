@@ -1,5 +1,68 @@
 [
   {
+    "id": "20261229_119",
+    "title": "BladeV2_target_3_warship_a0_00001_",
+    "source_file": "BladeV2_target_3_warship_a0_00001_.png",
+    "image": "./images/20261229_119_BladeV2_target_3_warship_a0_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:55:22",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.5), (isolated vibrant anime painted game prop:1.3), one modern navy steel battleship destroyer seen in strict flat horizontal side profile view facing right, wide sturdy dark gunmetal grey hull, crisp bridge tower radar mast and turrets, subtle amber lit cabin windows, floating centered with generous empty white margin on all sides",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 34051,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_118",
+    "title": "BladeV2_target_2_laptop_a0_00001_",
+    "source_file": "BladeV2_target_2_laptop_a0_00001_.png",
+    "image": "./images/20261229_118_BladeV2_target_2_laptop_a0_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:55:16",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.5), (isolated vibrant anime painted game prop:1.3), one open dark charcoal space-black laptop computer viewed strictly straight-on symmetric front view, bright glowing cyan and orange geometric chart on screen, solid dark black keyboard base firmly attached below, floating centered with wide empty white margin, crisp edges",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 33039,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_117",
+    "title": "BladeV2_target_1_ramen_a0_00001_",
+    "source_file": "BladeV2_target_1_ramen_a0_00001_.png",
+    "image": "./images/20261229_117_BladeV2_target_1_ramen_a0_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:55:11",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.5), (isolated vibrant anime painted game prop:1.3), one classic dark crimson-red and black ceramic bowl of ramen noodles viewed straight from symmetric slightly elevated front angle, rich golden amber broth, two soft boiled egg halves, sliced chashu pork, green onions, floating centered with huge empty white margin, crisp bold outline",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 32027,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261229_116",
     "title": "BladeV2_target_0_watermelon_a0_00001_",
     "source_file": "BladeV2_target_0_watermelon_a0_00001_.png",
