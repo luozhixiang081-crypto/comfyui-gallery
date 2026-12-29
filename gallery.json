@@ -1,5 +1,68 @@
 [
   {
+    "id": "20261229_100",
+    "title": "Blade_bg_3_fuji_dusk_00001_",
+    "source_file": "Blade_bg_3_fuji_dusk_00001_.png",
+    "image": "./images/20261229_100_Blade_bg_3_fuji_dusk_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:52:14",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "makoto shinkai anime movie background art, majestic twilight view of distant snow-capped mountain horizon above sea of lavender clouds, fiery crimson amber and deep indigo sunset sky, soft glowing atmospheric haze, clean open center composition, cinematic painterly art",
+    "negative": "people, person, human, character, girl, boy, silhouette of person, sword, text, watermark, signature, logo, frame, border, ui, low quality, blurry, muddy, distorted",
+    "params": {
+      "seed": 11044,
+      "steps": 22,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_099",
+    "title": "Blade_bg_2_ocean_sky_00001_",
+    "source_file": "Blade_bg_2_ocean_sky_00001_.png",
+    "image": "./images/20261229_099_Blade_bg_2_ocean_sky_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:52:11",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "makoto shinkai anime movie background art, vast sparkling azure ocean horizon under towering radiant white cumulus clouds, crisp vivid turquoise sea breeze, bright sunflare sky reflection, clean wide open center composition, cinematic painterly anime sky, no ships, no characters",
+    "negative": "people, person, human, character, girl, boy, silhouette of person, sword, text, watermark, signature, logo, frame, border, ui, low quality, blurry, muddy, distorted",
+    "params": {
+      "seed": 11033,
+      "steps": 22,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_098",
+    "title": "Blade_bg_1_tokyo_rain_00001_",
+    "source_file": "Blade_bg_1_tokyo_rain_00001_.png",
+    "image": "./images/20261229_098_Blade_bg_1_tokyo_rain_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:52:07",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "makoto shinkai anime movie background art, dreamy rainy tokyo boulevard at twilight, soft glowing cyan and magenta neon reflections on wet asphalt, towering city skyline out of focus in background, sparkling rain bokeh, open atmospheric center, cinematic high contrast painterly lighting, no characters",
+    "negative": "people, person, human, character, girl, boy, silhouette of person, sword, text, watermark, signature, logo, frame, border, ui, low quality, blurry, muddy, distorted",
+    "params": {
+      "seed": 11022,
+      "steps": 22,
+      "cfg": 7.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261229_097",
     "title": "Blade_bg_0_shrine_00001_",
     "source_file": "Blade_bg_0_shrine_00001_.png",
