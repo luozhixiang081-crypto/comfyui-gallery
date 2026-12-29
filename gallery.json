@@ -1,5 +1,89 @@
 [
   {
+    "id": "20261229_148",
+    "title": "BladePropV2_target_1_ramen_a2_00001_",
+    "source_file": "BladePropV2_target_1_ramen_a2_00001_.png",
+    "image": "./images/20261229_148_BladePropV2_target_1_ramen_a2_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 13:18:25",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(flat solid pure bright neon green #00FF00 chroma key background:1.5), richly painted anime movie food illustration, makoto shinkai style food art, one single glossy dark red and black lacquer ceramic bowl of steaming tonkotsu ramen, elevated symmetric front 45-degree view, gleaming golden broth, wavy noodles, pink-brown chashu pork slices, two soft boiled golden egg halves, pink narutomaki, dark nori sheets inside rim, centered floating with generous empty green margin, no green leaves sticking outside bowl, no shadow, no table",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry, white bowl, green bowl, green reflection on bowl, salad, chopsticks, crooked, tilted",
+    "params": {
+      "seed": 54507,
+      "steps": 25,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_147",
+    "title": "BladePropV2_target_1_ramen_a1_00001_",
+    "source_file": "BladePropV2_target_1_ramen_a1_00001_.png",
+    "image": "./images/20261229_147_BladePropV2_target_1_ramen_a1_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 13:18:22",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(flat solid pure bright neon green #00FF00 chroma key background:1.5), richly painted anime movie food illustration, makoto shinkai style food art, one single glossy dark red and black lacquer ceramic bowl of steaming tonkotsu ramen, elevated symmetric front 45-degree view, gleaming golden broth, wavy noodles, pink-brown chashu pork slices, two soft boiled golden egg halves, pink narutomaki, dark nori sheets inside rim, centered floating with generous empty green margin, no green leaves sticking outside bowl, no shadow, no table",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry, white bowl, green bowl, green reflection on bowl, salad, chopsticks, crooked, tilted",
+    "params": {
+      "seed": 53270,
+      "steps": 25,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_146",
+    "title": "BladePropV2_target_1_ramen_a0_00001_",
+    "source_file": "BladePropV2_target_1_ramen_a0_00001_.png",
+    "image": "./images/20261229_146_BladePropV2_target_1_ramen_a0_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 13:18:19",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(flat solid pure bright neon green #00FF00 chroma key background:1.5), richly painted anime movie food illustration, makoto shinkai style food art, one single glossy dark red and black lacquer ceramic bowl of steaming tonkotsu ramen, elevated symmetric front 45-degree view, gleaming golden broth, wavy noodles, pink-brown chashu pork slices, two soft boiled golden egg halves, pink narutomaki, dark nori sheets inside rim, centered floating with generous empty green margin, no green leaves sticking outside bowl, no shadow, no table",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry, white bowl, green bowl, green reflection on bowl, salad, chopsticks, crooked, tilted",
+    "params": {
+      "seed": 52033,
+      "steps": 25,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_145",
+    "title": "BladePropV2_target_0_watermelon_a2_00001_",
+    "source_file": "BladePropV2_target_0_watermelon_a2_00001_.png",
+    "image": "./images/20261229_145_BladePropV2_target_0_watermelon_a2_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 13:18:16",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(flat solid pure neon magenta #FF00FF chroma key background:1.5), richly painted anime movie food illustration, thick impasto painterly shading, one single whole round chilled dark-green striped watermelon with crisp wavy emerald and forest-green stripes, tiny glistening cold water droplets on rind, short curly stem flush on top, dramatic warm sunset rim light, centered floating with generous empty magenta margin around all sides, no shadow, no stand",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry, apple, tomato, pear, pink flesh, cut open, slice, magenta tint on fruit, pedestal, plate",
+    "params": {
+      "seed": 53495,
+      "steps": 25,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261229_144",
     "title": "BladePropV2_target_0_watermelon_a1_00001_",
     "source_file": "BladePropV2_target_0_watermelon_a1_00001_.png",
