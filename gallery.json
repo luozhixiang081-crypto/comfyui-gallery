@@ -1,5 +1,47 @@
 [
   {
+    "id": "20261229_116",
+    "title": "BladeV2_target_0_watermelon_a0_00001_",
+    "source_file": "BladeV2_target_0_watermelon_a0_00001_.png",
+    "image": "./images/20261229_116_BladeV2_target_0_watermelon_a0_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:55:05",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.5), (isolated vibrant anime painted game prop:1.3), one plump perfectly round whole dark green watermelon with bold jagged dark stripes and tiny curled green stem flush on top, floating centered in middle of canvas with huge empty white margin around all sides, front symmetrical view, vivid cel-shaded illustration",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 31015,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_115",
+    "title": "BladeV2_bg_5_blackhole_00001_",
+    "source_file": "BladeV2_bg_5_blackhole_00001_.png",
+    "image": "./images/20261229_115_BladeV2_bg_5_blackhole_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:55:00",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "makoto shinkai anime painted cosmic background art, vast deep indigo starry outer space with delicate golden amber and pale cyan stardust clouds framing far outer edges only, clean calm dark cosmic center space for UI focus, subtle twinkling stars, epic atmospheric anime movie sky, no glowing center circle, no eye, no spiral pupil",
+    "negative": "people, person, human, character, girl, boy, sword, text, letters, kanji, katakana, hiragana, signage, readable words, watermark, signature, logo, frame, border, ui, harsh cross lens flare, diagonal glare streak, low quality, blurry, muddy, distorted",
+    "params": {
+      "seed": 15099,
+      "steps": 24,
+      "cfg": 7.2,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261229_114",
     "title": "BladeV2_bg_4_orbit_00001_",
     "source_file": "BladeV2_bg_4_orbit_00001_.png",
