@@ -1,5 +1,26 @@
 [
   {
+    "id": "20261229_149",
+    "title": "BladePropV2_target_2_laptop_a0_00001_",
+    "source_file": "BladePropV2_target_2_laptop_a0_00001_.png",
+    "image": "./images/20261229_149_BladePropV2_target_2_laptop_a0_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 13:18:28",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(flat solid pure neon magenta #FF00FF chroma key background:1.5), detailed anime painted tech prop illustration, rich metallic shading, one single open matte dark charcoal-grey aluminum laptop computer viewed straight-on symmetrical front angle, glowing crisp cyan and amber bar chart dashboard on screen, solid complete dark keyboard deck with softly glowing blue keys below screen, warm sunset-cyan rim highlights, centered floating with generous empty magenta margin, no shadow, no desk",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry, side angle, skewed, silver washed out, blank white screen, magenta screen, floating icon, person, hand",
+    "params": {
+      "seed": 53047,
+      "steps": 25,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261229_148",
     "title": "BladePropV2_target_1_ramen_a2_00001_",
     "source_file": "BladePropV2_target_1_ramen_a2_00001_.png",
