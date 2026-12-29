@@ -1,5 +1,47 @@
 [
   {
+    "id": "20261229_142",
+    "title": "BladeV3_target_5_volcano_a2_00001_",
+    "source_file": "BladeV3_target_5_volcano_a2_00001_.png",
+    "image": "./images/20261229_142_BladeV3_target_5_volcano_a2_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:58:51",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.45), (isolated anime landscape prop illustration:1.3), one single classic triangular stratovolcano mountain cone seen in STRICT FRONT SIDE VIEW, broad dark charcoal-brown basalt rocky slopes, flat top crater overflowing with bright glowing orange-red molten lava streams running halfway down the dark rocky face, straight flat clean bottom base edge, centered with generous empty white margin on all sides, bold anime outline",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry, top-down view, overhead aerial view, circle, ring, crater hole only, fried egg, snow, ice, cloud smoke hiding mountain",
+    "params": {
+      "seed": 47289,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "风景"
+    ]
+  },
+  {
+    "id": "20261229_141",
+    "title": "BladeV3_target_5_volcano_a1_00001_",
+    "source_file": "BladeV3_target_5_volcano_a1_00001_.png",
+    "image": "./images/20261229_141_BladeV3_target_5_volcano_a1_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:58:45",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.45), (isolated anime landscape prop illustration:1.3), one single classic triangular stratovolcano mountain cone seen in STRICT FRONT SIDE VIEW, broad dark charcoal-brown basalt rocky slopes, flat top crater overflowing with bright glowing orange-red molten lava streams running halfway down the dark rocky face, straight flat clean bottom base edge, centered with generous empty white margin on all sides, bold anime outline",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry, top-down view, overhead aerial view, circle, ring, crater hole only, fried egg, snow, ice, cloud smoke hiding mountain",
+    "params": {
+      "seed": 46172,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "风景"
+    ]
+  },
+  {
     "id": "20261229_140",
     "title": "BladeV3_target_5_volcano_a0_00001_",
     "source_file": "BladeV3_target_5_volcano_a0_00001_.png",
