@@ -1,5 +1,110 @@
 [
   {
+    "id": "20261229_130",
+    "title": "BladeV2_target_6_moon_a2_00001_",
+    "source_file": "BladeV2_target_6_moon_a2_00001_.png",
+    "image": "./images/20261229_130_BladeV2_target_6_moon_a2_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:56:19",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure black background:1.55), (isolated astronomical space illustration:1.3), one complete intact perfectly round full luminous silver-blue moon sphere centered in middle of frame with large empty black space around all sides, rich crisp lunar craters and dark maria texture, soft icy sapphire rim glow, no stars in corners, sharp circular silhouette",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 39081,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_129",
+    "title": "BladeV2_target_6_moon_a1_00001_",
+    "source_file": "BladeV2_target_6_moon_a1_00001_.png",
+    "image": "./images/20261229_129_BladeV2_target_6_moon_a1_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:56:13",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure black background:1.55), (isolated astronomical space illustration:1.3), one complete intact perfectly round full luminous silver-blue moon sphere centered in middle of frame with large empty black space around all sides, rich crisp lunar craters and dark maria texture, soft icy sapphire rim glow, no stars in corners, sharp circular silhouette",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 38084,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_128",
+    "title": "BladeV2_target_6_moon_a0_00001_",
+    "source_file": "BladeV2_target_6_moon_a0_00001_.png",
+    "image": "./images/20261229_128_BladeV2_target_6_moon_a0_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:56:08",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure black background:1.55), (isolated astronomical space illustration:1.3), one complete intact perfectly round full luminous silver-blue moon sphere centered in middle of frame with large empty black space around all sides, rich crisp lunar craters and dark maria texture, soft icy sapphire rim glow, no stars in corners, sharp circular silhouette",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 37087,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_127",
+    "title": "BladeV2_target_5_volcano_a2_00001_",
+    "source_file": "BladeV2_target_5_volcano_a2_00001_.png",
+    "image": "./images/20261229_127_BladeV2_target_5_volcano_a2_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:56:03",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.5), (isolated vibrant anime painted game prop:1.3), one broad sturdy dark charcoal basalt volcanic mountain cone, glowing fiery bright orange-red molten lava pool erupting inside the top crater with glowing red magma cracks running down dark brown rocky slopes, clean straight flat bottom edge, symmetric front view, floating centered",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 38069,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
+    "id": "20261229_126",
+    "title": "BladeV2_target_5_volcano_a1_00001_",
+    "source_file": "BladeV2_target_5_volcano_a1_00001_.png",
+    "image": "./images/20261229_126_BladeV2_target_5_volcano_a1_00001_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-29 12:55:58",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "(plain solid pure white background:1.5), (isolated vibrant anime painted game prop:1.3), one broad sturdy dark charcoal basalt volcanic mountain cone, glowing fiery bright orange-red molten lava pool erupting inside the top crater with glowing red magma cracks running down dark brown rocky slopes, clean straight flat bottom edge, symmetric front view, floating centered",
+    "negative": "human, person, boy, girl, hand, fingers, face, eyes, anime character, mascot, pedestal, stand, bracket, tripod, holder, base, table, desk, plate under object, floor shadow, cast shadow, drop shadow, reflection on ground, ground, sea, water splash, ocean, scenery, sky, clouds background, landscape, room, wall, chopsticks, text, watermark, signature, logo, label, frame, border, cropped, cut off, multiple objects, collage, snow cap, white ring, floating debris, low quality, blurry",
+    "params": {
+      "seed": 37072,
+      "steps": 24,
+      "cfg": 7.5,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261229_125",
     "title": "BladeV2_target_5_volcano_a0_00001_",
     "source_file": "BladeV2_target_5_volcano_a0_00001_.png",
