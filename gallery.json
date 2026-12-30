@@ -1,5 +1,26 @@
 [
   {
+    "id": "20261230_153",
+    "title": "bg_0_concert_00002_",
+    "source_file": "bg_0_concert_00002_.png",
+    "image": "./images/20261230_153_bg_0_concert_00002_.png",
+    "workflow_file": "",
+    "created_at": "2026-12-30 21:55:50",
+    "model": "dreamshaper_8_pruned.safetensors",
+    "positive": "Makoto Shinkai theatrical anime movie background art, breathtaking grand empty stadium concert hall interior at night, intricate curved overhead steel lighting trusses and glowing golden LED light arrays framing deep indigo tiered empty balconies, symmetrical warm amber gold, champagne, and soft rose volumetric light shafts curving through rich atmospheric mist, countless delicate shimmering bokeh particles and dust motes catching backlighting, glossy brushed dark stage floor with warm light reflections, spacious calm center composition for foreground framing, richly detailed architectural depth, zero black void, completely empty stage, no people, no silhouettes, masterpiece, ultra-detailed",
+    "negative": "person, people, human, singer, musician, crowd, audience, silhouette, figure, doll, statue, face, hands, portrait, character, anime girl, anime boy, mannequin, sculpture, text, letters, words, typography, watermark, signature, logo, copyright, frame, border, comic panel, UI, HUD, blurry, lowres, ugly, deformed, artifacts, jpeg artifacts, empty black void, flat gradient, simple vector",
+    "params": {
+      "seed": 202612402,
+      "steps": 24,
+      "cfg": 7.0,
+      "sampler": "dpmpp_2m",
+      "scheduler": "karras"
+    },
+    "tags": [
+      "待分类"
+    ]
+  },
+  {
     "id": "20261230_152",
     "title": "bg_2_star_arena_00001_",
     "source_file": "bg_2_star_arena_00001_.png",
